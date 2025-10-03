@@ -1,0 +1,44 @@
+.main {
+  box-shadow: 7px 7px 28px 28px rgb(0, 235, 0);  width: 202px;
+  background-color: rgb(22, 22, 22);
+  margin: 0 auto;
+}
+
+.result {
+  width: 96%;
+  position: relative;
+  top: -2px;
+  padding-bottom: 1.5pc;
+  background-color: black;
+  color: #fff;
+}
+
+.clearBtn {
+  width: 50%;
+  margin-top: 10px;
+  margin-bottom: 6px;
+  background-color: transparent;
+  box-shadow: 2px 2px 2px rgb(255, 255, 255);
+  color: rgb(0, 235, 0);;
+}
+
+.btn {
+  background-color: transparent;
+  box-shadow: 2px 2px 2px white;
+  width: 45.2px;
+  margin: 1px;
+  color: rgb(0, 235, 0);;
+}
+
+.halfBtn {
+  background-color: transparent;
+  box-shadow: 2px px 2px white;
+  width: 98.5px;
+  margin-top: 5px;
+  color: rgb(0, 235, 0);;
+}
+@media screen and (max-width: 500px){
+  body{
+    margin-top: 18pc;
+  }
+}
